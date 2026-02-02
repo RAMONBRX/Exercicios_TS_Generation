@@ -21,7 +21,7 @@ for(let cor of cores){
     console.log(cor);
 }
 
-console.log("\nListar todas as cores:\n")
+console.log("\nListar todas as cores ordenadas: \n")
 
 cores.sort();
 for(let cor of cores){
